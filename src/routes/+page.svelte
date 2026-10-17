@@ -15,7 +15,10 @@
 	<meta name="description" content={description} />
 	<meta property="og:title" content="{title}: A Musical Film Company" />
 	<meta property="og:description" content={description} />
-	<meta property="og:image" content="https://gozarproductions.com/website-preview.jpeg" />
+	<meta
+		property="og:image"
+		content="https://gozarproductions.com/website-preview.jpeg"
+	/>
 	<meta property="og:image:width" content="1920" />
 	<meta property="og:image:height" content="1080" />
 	<meta property="og:image:type" content="image/jpeg" />
@@ -26,7 +29,10 @@
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta name="twitter:title" content="{title}: A Musical Film Company" />
 	<meta name="twitter:description" content={description} />
-	<meta name="twitter:image" content="https://gozarproductions.com/website-preview.jpeg" />
+	<meta
+		name="twitter:image"
+		content="https://gozarproductions.com/website-preview.jpeg"
+	/>
 
 	<link rel="canonical" href="https://gozarproductions.com/" />
 </svelte:head>
@@ -102,54 +108,60 @@
 >
 	<h2>Our Streams</h2>
 	<p>
-		We also have streams on Twitch, YouTube, and TikTok, where we're either singing, playing
-		video games, writing and voice acting, or just chatting with you guys! If you wanna get a chance to meet the team, join us
+		We also have streams on Twitch, YouTube, and TikTok, where we're either
+		singing, playing video games, writing and voice acting, or just chatting
+		with you guys! If you wanna get a chance to meet the team, join us
 		during our streams!
 	</p>
-    
+
 	<div class="columns horizontal-container">
-        <Button link="https://twitch.tv/Erallie" newTab={true} columns={true}
-            >Visit Twitch</Button
-        >
-		<Button link="https://www.youtube.com/@ErallieVODs" newTab={true} columns={true}
-			>Visit YouTube</Button
+		<Button link="https://twitch.tv/Erallie" newTab={true} columns={true}
+			>Visit Twitch</Button
 		>
-		<Button link="https://www.tiktok.com/@erallievods" newTab={true} columns={true}
-			>Visit TikTok</Button
+		<Button
+			link="https://www.youtube.com/@ErallieVODs"
+			newTab={true}
+			columns={true}>Visit YouTube</Button
+		>
+		<Button
+			link="https://www.tiktok.com/@erallievods"
+			newTab={true}
+			columns={true}>Visit TikTok</Button
 		>
 	</div>
 </Section>
 
-
-<Section
-	id="songlist"
-	type={SectionType.White}
-	textColor={TextColor.Black}
->
+<Section id="songlist" type={SectionType.White} textColor={TextColor.Black}>
 	<h2>Our Songlist</h2>
 	<p>
-		During our Singing Streams, we choose to sing <em>only</em> your song requests. We have a website where you can view our available songs, request a song, and watch the request queue. Our Singing Streams only last an hour, so make sure you get those requests in quickly!
+		During our Singing Streams, we choose to sing <em>only</em> your song requests.
+		We have a website where you can view our available songs, request a song,
+		and watch the request queue. Our Singing Streams only last an hour, so make
+		sure you get those requests in quickly!
 	</p>
-    
-    <Button link="https://songlist.gozarproductions.com"
-        >View Songlist</Button
-    >
+
+	<Button link="https://songlist.gozarproductions.com">View Songlist</Button>
 </Section>
 
 <Section
-	id="merch"
+	id="vcc"
 	type={SectionType.Image}
-	textColor={TextColor.Black}
-	backgroundSource="/shop-background.webp"
+	textColor={TextColor.White}
+	backgroundSource="/vcc-background-6.webp"
 >
-	<h2>Our Merch</h2>
+	<h2>Our VCC Packages</h2>
 	<p>
-		We offer merchandise and high-quality downloads through our online
-		store. All proceeds directly support the creation of bigger and better
-		projects.
+		We create world and avatar tools and packages for <a
+			href="https://hello.vrchat.com/"
+			target="_blank"
+			class="light-override">VRChat</a
+		>
+		and offer them for <em>free</em> via our listing for the VRChat Creator Companion.
+		Our heart is to share these tools with as many people as possible to enhance
+		their virtual experience, and the VCC is the best way to do that.
 	</p>
-	<Button link="https://ko-fi.com/gozarproductions/shop/merch" newTab={true}
-		>Browse Shop</Button
+	<Button link="https://vcc.gozarproductions.com" newTab={true}
+		>View Packages</Button
 	>
 </Section>
 
@@ -199,6 +211,23 @@
 	</p>
 	<Button link="https://disney.gozarproductions.com" newTab={false}
 		>Learn More</Button
+	>
+</Section>
+
+<Section
+	id="merch"
+	type={SectionType.Image}
+	textColor={TextColor.Black}
+	backgroundSource="/shop-background.webp"
+>
+	<h2>Our Merch</h2>
+	<p>
+		We offer merchandise and high-quality downloads through our online
+		store. All proceeds directly support the creation of bigger and better
+		projects.
+	</p>
+	<Button link="https://ko-fi.com/gozarproductions/shop/merch" newTab={true}
+		>Browse Shop</Button
 	>
 </Section>
 
@@ -390,13 +419,32 @@ c1331 0 1475 -2 1475 -16 0 -16 -456 -3001 -466 -3047 l-6 -27 -1239 0 -1239
 					link="https://vrc.group/GOZAR.6930"
 					newTab={true}
 					columns={true}
-					><svg id="Logo" xmlns="http://www.w3.org/2000/svg" viewBox="150 100 900 400">
-                        <path fill="currentColor" d="M982.78,113.33H217.23c-24.93,0-45.23,20.29-45.23,45.23v188.9c0,24.95,20.3,45.23,45.23,45.23h663.19l61.54,79.17c7.64,9.82,15.79,14.79,24.25,14.79,5.46,0,10.55-2.11,14.38-5.94,4.56-4.59,6.87-11,6.86-19.11l-.08-69.16c22.78-2.31,40.64-21.6,40.64-45v-188.89c0-24.96-20.29-45.23-45.22-45.23ZM1011.34,347.47c0,15.78-12.8,28.56-28.56,28.56h-12.1v1.11l.12,84.57c-.02,5.53-1.76,8.29-4.59,8.29s-6.76-2.8-11.1-8.37l-66.52-85.61H217.23c-15.79,0-28.56-12.78-28.56-28.56v-187.81c0-15.78,12.78-28.56,28.56-28.56h765.55c15.78,0,28.56,12.8,28.56,28.56v187.81Z"/>
-                        <path fill="currentColor" d="M330.47,177.77c-4.53,0-8.02,1.45-9.06,5.36l-31.29,111.56-31.5-111.56c-1.04-3.92-4.53-5.36-9.06-5.36-7.19,0-16.87,4.53-16.87,11.12,0,.41.21,1.23.41,2.06l39.73,129.48c2.06,6.17,9.47,9.06,17.29,9.06s15.44-2.89,17.29-9.06l39.52-129.48c.21-.83.41-1.43.41-2.06,0-6.38-9.66-11.12-16.87-11.12Z"/>
-                        <path fill="currentColor" d="M434.81,261.96c15.44-4.74,26.97-17.5,26.97-41.16,0-32.75-21.82-43.03-48.79-43.03h-40.75c-5.15,0-8.64,3.91-8.64,8.23h-.02v133.83c0,5.55,6.59,8.44,13.38,8.44s13.38-2.89,13.38-8.44v-53.73h17.29l29.24,56.81c2.06,4.11,5.57,6.38,9.27,6.38,7.81,0,16.67-7.21,16.67-14,0-.83-.19-2.26-1.02-3.3l-26.97-50.02ZM413.01,245.07h-22.65v-43.84h22.65c13.38,0,22.03,5.76,22.03,22.03s-8.64,21.82-22.03,21.82Z"/>
-                        <polygon fill="currentColor" points="771.7 274.52 807.52 274.52 789.61 211.33 771.7 274.52"/>
-                        <path fill="currentColor" d="M938.76,164.13h-432.7c-15.78,0-28.56,12.79-28.56,28.56v120.64c0,15.78,12.79,28.56,28.56,28.56h432.7c15.78,0,28.56-12.79,28.56-28.56v-120.64c0-15.78-12.79-28.56-28.56-28.56ZM548.36,305.98v.03c18.72,0,20.38-13.38,20.99-22.03.41-6.38,6.17-8.44,13.17-8.44,9.27,0,13.59,2.68,13.59,13.17,0,24.91-20.38,40.75-49.2,40.75-25.93,0-47.34-12.76-47.34-47.15v-57.43c0-34.37,21.61-47.15,47.54-47.15,28.61,0,49,15.23,49,39.11,0,10.7-4.32,13.17-13.38,13.17-7.62,0-13.17-2.26-13.38-8.44-.41-6.38-1.85-20.38-21.4-20.38-13.8,0-21.61,7.62-21.61,23.67v57.43c0,16.06,7.81,23.67,22.03,23.67ZM716.11,319.8v.02c0,5.55-6.79,8.44-13.38,8.44s-13.38-2.89-13.38-8.44v-59.08h-46.32v59.08c0,5.55-6.79,8.44-13.38,8.44s-13.38-2.89-13.38-8.44v-133.82c0-5.76,6.59-8.23,13.38-8.23s13.38,2.47,13.38,8.23v53.73h46.32v-53.73c0-5.76,6.59-8.23,13.38-8.23s13.38,2.47,13.38,8.23v133.8ZM830.15,328.25h0c-4.53,0-8.02-1.43-9.06-5.36l-7.83-27.39h-47.15l-7.81,27.39c-1.04,3.91-4.53,5.36-9.06,5.36-7.21,0-16.87-4.53-16.87-11.12,0-.41.21-1.23.41-2.06l39.73-129.48c1.85-6.17,9.47-9.06,17.08-9.06s15.44,2.89,17.29,9.06l39.73,129.48c.21.83.41,1.43.41,2.06,0,6.38-9.68,11.12-16.87,11.12ZM936.77,201.85h-30.05v117.94c0,5.55-6.79,8.44-13.38,8.44s-13.38-2.89-13.38-8.44v-117.94h-30.26c-5.34,0-8.44-5.57-8.44-12.14,0-5.76,2.68-11.95,8.44-11.95h87.07c5.76,0,8.44,6.17,8.44,11.95,0,6.38-3.09,12.14-8.44,12.14Z"/>
-                        </svg>
+					><svg
+						id="Logo"
+						xmlns="http://www.w3.org/2000/svg"
+						viewBox="150 100 900 400"
+					>
+						<path
+							fill="currentColor"
+							d="M982.78,113.33H217.23c-24.93,0-45.23,20.29-45.23,45.23v188.9c0,24.95,20.3,45.23,45.23,45.23h663.19l61.54,79.17c7.64,9.82,15.79,14.79,24.25,14.79,5.46,0,10.55-2.11,14.38-5.94,4.56-4.59,6.87-11,6.86-19.11l-.08-69.16c22.78-2.31,40.64-21.6,40.64-45v-188.89c0-24.96-20.29-45.23-45.22-45.23ZM1011.34,347.47c0,15.78-12.8,28.56-28.56,28.56h-12.1v1.11l.12,84.57c-.02,5.53-1.76,8.29-4.59,8.29s-6.76-2.8-11.1-8.37l-66.52-85.61H217.23c-15.79,0-28.56-12.78-28.56-28.56v-187.81c0-15.78,12.78-28.56,28.56-28.56h765.55c15.78,0,28.56,12.8,28.56,28.56v187.81Z"
+						/>
+						<path
+							fill="currentColor"
+							d="M330.47,177.77c-4.53,0-8.02,1.45-9.06,5.36l-31.29,111.56-31.5-111.56c-1.04-3.92-4.53-5.36-9.06-5.36-7.19,0-16.87,4.53-16.87,11.12,0,.41.21,1.23.41,2.06l39.73,129.48c2.06,6.17,9.47,9.06,17.29,9.06s15.44-2.89,17.29-9.06l39.52-129.48c.21-.83.41-1.43.41-2.06,0-6.38-9.66-11.12-16.87-11.12Z"
+						/>
+						<path
+							fill="currentColor"
+							d="M434.81,261.96c15.44-4.74,26.97-17.5,26.97-41.16,0-32.75-21.82-43.03-48.79-43.03h-40.75c-5.15,0-8.64,3.91-8.64,8.23h-.02v133.83c0,5.55,6.59,8.44,13.38,8.44s13.38-2.89,13.38-8.44v-53.73h17.29l29.24,56.81c2.06,4.11,5.57,6.38,9.27,6.38,7.81,0,16.67-7.21,16.67-14,0-.83-.19-2.26-1.02-3.3l-26.97-50.02ZM413.01,245.07h-22.65v-43.84h22.65c13.38,0,22.03,5.76,22.03,22.03s-8.64,21.82-22.03,21.82Z"
+						/>
+						<polygon
+							fill="currentColor"
+							points="771.7 274.52 807.52 274.52 789.61 211.33 771.7 274.52"
+						/>
+						<path
+							fill="currentColor"
+							d="M938.76,164.13h-432.7c-15.78,0-28.56,12.79-28.56,28.56v120.64c0,15.78,12.79,28.56,28.56,28.56h432.7c15.78,0,28.56-12.79,28.56-28.56v-120.64c0-15.78-12.79-28.56-28.56-28.56ZM548.36,305.98v.03c18.72,0,20.38-13.38,20.99-22.03.41-6.38,6.17-8.44,13.17-8.44,9.27,0,13.59,2.68,13.59,13.17,0,24.91-20.38,40.75-49.2,40.75-25.93,0-47.34-12.76-47.34-47.15v-57.43c0-34.37,21.61-47.15,47.54-47.15,28.61,0,49,15.23,49,39.11,0,10.7-4.32,13.17-13.38,13.17-7.62,0-13.17-2.26-13.38-8.44-.41-6.38-1.85-20.38-21.4-20.38-13.8,0-21.61,7.62-21.61,23.67v57.43c0,16.06,7.81,23.67,22.03,23.67ZM716.11,319.8v.02c0,5.55-6.79,8.44-13.38,8.44s-13.38-2.89-13.38-8.44v-59.08h-46.32v59.08c0,5.55-6.79,8.44-13.38,8.44s-13.38-2.89-13.38-8.44v-133.82c0-5.76,6.59-8.23,13.38-8.23s13.38,2.47,13.38,8.23v53.73h46.32v-53.73c0-5.76,6.59-8.23,13.38-8.23s13.38,2.47,13.38,8.23v133.8ZM830.15,328.25h0c-4.53,0-8.02-1.43-9.06-5.36l-7.83-27.39h-47.15l-7.81,27.39c-1.04,3.91-4.53,5.36-9.06,5.36-7.21,0-16.87-4.53-16.87-11.12,0-.41.21-1.23.41-2.06l39.73-129.48c1.85-6.17,9.47-9.06,17.08-9.06s15.44,2.89,17.29,9.06l39.73,129.48c.21.83.41,1.43.41,2.06,0,6.38-9.68,11.12-16.87,11.12ZM936.77,201.85h-30.05v117.94c0,5.55-6.79,8.44-13.38,8.44s-13.38-2.89-13.38-8.44v-117.94h-30.26c-5.34,0-8.44-5.57-8.44-12.14,0-5.76,2.68-11.95,8.44-11.95h87.07c5.76,0,8.44,6.17,8.44,11.95,0,6.38-3.09,12.14-8.44,12.14Z"
+						/>
+					</svg>
 				</NotificationButton>
 			</div>
 		</div>

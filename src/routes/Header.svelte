@@ -206,7 +206,7 @@
 					<span>More</span>
 					<ul>
 						<div class="backdrop"></div>
-                        <li
+						<li
 							aria-current={page.url.pathname.startsWith(
 								"/#songlist"
 							)
@@ -216,13 +216,11 @@
 							<a href="/#songlist">Our Songlist</a>
 						</li>
 						<li
-							aria-current={page.url.pathname.startsWith(
-								"/#merch"
-							)
+							aria-current={page.url.pathname.startsWith("/#vcc")
 								? "page"
 								: undefined}
 						>
-							<a href="/#merch">Our Merch</a>
+							<a href="/#vcc">Our VCC Packages</a>
 						</li>
 						<li
 							aria-current={page.url.pathname.startsWith(
@@ -241,6 +239,15 @@
 								: undefined}
 						>
 							<a href="/#disney">Our Disney Balls</a>
+						</li>
+						<li
+							aria-current={page.url.pathname.startsWith(
+								"/#merch"
+							)
+								? "page"
+								: undefined}
+						>
+							<a href="/#merch">Our Merch</a>
 						</li>
 						<li
 							aria-current={page.url.pathname.startsWith(
