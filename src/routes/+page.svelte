@@ -27,6 +27,8 @@
 	<meta property="og:type" content="website" />
 
 	<meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@ErikaGozar" />
+    <meta name="twitter:creator" content="@ErikaGozar" />
 	<meta name="twitter:title" content="{title}: A Musical Film Company" />
 	<meta name="twitter:description" content={description} />
 	<meta
