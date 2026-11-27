@@ -33,7 +33,7 @@
 	<meta name="twitter:description" content={description} />
 	<meta
 		name="twitter:image"
-		content="https://gozarproductions.com/website-preview.jpeg"
+		content="https://gozarproductions.com/website-preview-x.webp"
 	/>
 
 	<link rel="canonical" href="https://gozarproductions.com/" />
