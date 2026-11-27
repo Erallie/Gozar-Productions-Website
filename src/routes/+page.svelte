@@ -17,7 +17,7 @@
 	<meta property="og:description" content={description} />
 	<meta
 		property="og:image"
-		content="https://gozarproductions.com/website-preview.jpeg"
+		content="https://gozarproductions.com/website-preview-new.jpg"
 	/>
 	<meta property="og:image:width" content="1920" />
 	<meta property="og:image:height" content="1080" />
@@ -33,7 +33,7 @@
 	<meta name="twitter:description" content={description} />
 	<meta
 		name="twitter:image"
-		content="https://gozarproductions.com/website-preview-x.webp"
+		content="https://gozarproductions.com/website-preview-new.webp"
 	/>
 
 	<link rel="canonical" href="https://gozarproductions.com/" />
