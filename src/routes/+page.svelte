@@ -20,7 +20,7 @@
 		content="https://gozarproductions.com/website-preview-new.jpg"
 	/>
 	<meta property="og:image:width" content="1920" />
-	<meta property="og:image:height" content="1080" />
+	<meta property="og:image:height" content="960" />
 	<meta property="og:image:type" content="image/jpeg" />
 	<meta property="og:url" content="https://gozarproductions.com" />
 	<meta property="og:site_name" content={title} />
