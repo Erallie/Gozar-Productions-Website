@@ -54,6 +54,7 @@
 	id="videos"
 	type={SectionType.Video}
 	backgroundSource="/watch-background.webm"
+	backgroundVideoMp4="/watch-background.mp4"
 	textColor={TextColor.White}
 >
 	<h2>Our Videos</h2>
@@ -172,6 +173,7 @@
 	type={SectionType.Video}
 	textColor={TextColor.White}
 	backgroundSource="/vr-assets-background-2.webm"
+	backgroundVideoMp4="/vr-assets-background-2.mp4"
 >
 	<h2>Our VR Assets</h2>
 	<p>

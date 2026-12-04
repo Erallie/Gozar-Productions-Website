@@ -5,8 +5,14 @@
 		TextColor,
 	} from "$lib/types/types";
 	import { onMount } from "svelte";
-	let { id, type, backgroundSource, textColor, children }: SectionProps =
-		$props();
+	let {
+		id,
+		type,
+		backgroundSource,
+		backgroundVideoMp4,
+		textColor,
+		children,
+	}: SectionProps = $props();
 
 	import { barFinalHeight } from "./stores";
 
@@ -53,9 +59,11 @@
     "
 >
 	{#if type == SectionType.Video}
-		<video autoplay muted loop>
+		<video autoplay muted loop playsinline aria-hidden="true">
+			{#if backgroundVideoMp4}
+				<source src={backgroundVideoMp4} type="video/mp4" />
+			{/if}
 			<source src={backgroundSource} type="video/webm" />
-			Your browser does not support the video tag.
 		</video>
 	{/if}
 	<div>

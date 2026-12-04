@@ -15,6 +15,7 @@ export type SectionProps = {
 	type: SectionType;
 	textColor: TextColor;
 	backgroundSource?: string;
+	backgroundVideoMp4?: string;
 	children: any;
 };
 
