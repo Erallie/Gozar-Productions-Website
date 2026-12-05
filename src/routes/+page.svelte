@@ -6,6 +6,7 @@
 	/* import Donate from "./Donate.svelte"; */
 
 	const title = "Gozar Productions";
+	const previewImage = "https://gozarproductions.com/website-preview-1920.jpg";
 	const description =
 		"Gozar Productions is a small company engaging in projects ranging from short films and music videos to Discord bots and Obsidian plugins to live music performances in virtual reality. Birthed from a young girl's aspirations and pet projects, this small company endeavors to share our passions with the world for all to enjoy.";
 </script>
@@ -15,10 +16,7 @@
 	<meta name="description" content={description} />
 	<meta property="og:title" content="{title}: A Musical Film Company" />
 	<meta property="og:description" content={description} />
-	<meta
-		property="og:image"
-		content="https://gozarproductions.com/website-preview-new.jpg"
-	/>
+	<meta property="og:image" content={previewImage} />
 	<meta property="og:image:width" content="1920" />
 	<meta property="og:image:height" content="960" />
 	<meta property="og:image:type" content="image/jpeg" />
@@ -31,10 +29,7 @@
     <meta name="twitter:creator" content="@ErikaGozar" />
 	<meta name="twitter:title" content="{title}: A Musical Film Company" />
 	<meta name="twitter:description" content={description} />
-	<meta
-		name="twitter:image"
-		content="https://gozarproductions.com/website-preview-new.webp"
-	/>
+	<meta name="twitter:image" content={previewImage} />
 
 	<link rel="canonical" href="https://gozarproductions.com/" />
 </svelte:head>
