@@ -370,7 +370,7 @@ c1331 0 1475 -2 1475 -16 0 -16 -456 -3001 -466 -3047 l-6 -27 -1239 0 -1239
                     </svg>
 				</NotificationButton>
 				<NotificationButton
-					link="https://ko-fi.com/GozarProductions"
+					link="https://ko-fi.com/GozarProductions/posts"
 					newTab={true}
 					columns={true}
 					><svg
